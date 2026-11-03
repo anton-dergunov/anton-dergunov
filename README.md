@@ -21,13 +21,20 @@ These are my own projects: research and ML first, then the tools I built and use
 - **[spoken-usage-retrieval](https://github.com/anton-dergunov/spoken-usage-retrieval)**: Retrieving and ranking authentic word and phrase usage from native speech.
 - **[task-concept-retrieval](https://github.com/anton-dergunov/task-concept-retrieval)**: Given a short task description, retrieve the most appropriate concept from a fixed vocabulary of 4,257 visual symbols: hybrid lexical-semantic retrieval, embedding models, reranking, calibration, and abstention.
 
-### Agents and context engineering
+### Reading research papers with LLM agents
 
-_Preparing content so that an LLM agent can use it: extraction to clean Markdown, retrieval done ahead of the agent, and the token cost measured._
+_Designed by measurement. A library of research papers that an LLM agent reads, files and reviews, citing every claim by its page, and two readers that put the paper beside the agent's chat. Each choice of the text format, the prompts and the models was measured on real papers, and the experiments are in the repository. The library works on its own in Claude Code; the readers add the PDF beside the chat, in VS Code at the desk, or on a tablet and a Mac._
+
+- **[agentic-paper-library](https://github.com/anton-dergunov/agentic-paper-library)**: Reading and organising a research-paper library with a coding agent: each paper kept as its PDF and its text, and skills for adding, reading and reviewing them.
+- **[carrel](https://github.com/anton-dergunov/carrel)**: Read research papers on a tablet or a Mac with Claude Code beside them: the paper, a chat whose citations turn its pages, and the whole library around them, searched by text and by meaning.
+- **[vscode-pdf-viewer](https://github.com/anton-dergunov/vscode-pdf-viewer)**: Minimal PDF viewer for VS Code with highlights and links to a section or page, including from the Claude Code chat.
+
+### Agentic planning and context engineering
+
+_An LLM agent working inside a plain-text planning system, and the pipeline that prepares what it files: capture from any device, extraction to clean Markdown, related notes retrieved ahead of the agent, and the token cost measured. Each runs on its own; the pipeline's choices were measured in experiments kept in its repository._
 
 - **[agentic-org-planner](https://github.com/anton-dergunov/agentic-org-planner)**: Org-mode planning system for Emacs with an LLM agent working on the plan: it adds, files and edits tasks in your own files, every change reviewed as a diff.
 - **[agent-context-pipeline](https://github.com/anton-dergunov/agent-context-pipeline)**: Capture from any device, extraction to clean Markdown (web pages, PDFs, OCR, speech), and retrieval of related notes, delivered as an inbox a coding agent can file.
-- **[agentic-paper-library](https://github.com/anton-dergunov/agentic-paper-library)**: Reading and organising a research-paper library with a coding agent: each paper kept as its PDF and its text, and skills for adding, reading and reviewing them.
 
 ### Applied LLM and speech systems
 
@@ -41,8 +48,6 @@ _Preparing content so that an LLM agent can use it: extraction to clean Markdown
 
 ## Tools I built and use
 
-- **[carrel](https://github.com/anton-dergunov/carrel)**: Read a paper on a tablet with Claude Code beside it: the PDF in one pane, a chat in the other, citations that turn the PDF to the cited page. _(prototype)_
-- **[vscode-pdf-viewer](https://github.com/anton-dergunov/vscode-pdf-viewer)**: Minimal PDF viewer for VS Code with highlights and links to a section or page, including from the Claude Code chat.
 - **[lectern](https://github.com/anton-dergunov/lectern)**: Read Jupyter notebooks and markdown on a tablet, a phone or an e-ink reader, and publish them as a website.
 - **[lightroom-bracket-stacker](https://github.com/anton-dergunov/lightroom-bracket-stacker)**: Plugin for Adobe Lightroom Classic that finds exposure-bracketed sequences and imports each one as a stack, ready for HDR merge.
 - **[The Vim Wilds](https://vim-wilds.pages.dev/)**: A mobile-first, offline-capable course for learning Vim through short exercises, with every taught command checked against native Vim.
