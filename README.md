@@ -18,7 +18,7 @@ These are my own projects: research and ML first, then the tools I built and use
 
 ### Retrieval and ranking
 
-- **[spoken-usage-retrieval](https://github.com/anton-dergunov/spoken-usage-retrieval)**: Information retrieval over native speech: an index built from the captions of curated YouTube channels, searched for real uses of a word or phrase, ranked, and played at the exact moment each is spoken.
+- **[spoken-usage-retrieval](https://github.com/anton-dergunov/spoken-usage-retrieval)**: A search engine for words in native speech: a language learner types a word and hears native speakers say it in short video clips, the best examples first. Sentence segmentation, multilingual search, ranking, and evaluation with a human-calibrated LLM judge.
 - **[task-concept-retrieval](https://github.com/anton-dergunov/task-concept-retrieval)**: Given a short task description, retrieve the most appropriate concept from a fixed vocabulary of 4,257 visual symbols: hybrid lexical-semantic retrieval, embedding models, reranking, calibration, and abstention.
 
 ### Reading research papers with LLM agents
@@ -48,7 +48,7 @@ _A set of tools that work together, designed by measurement._
 
 - **[lectern](https://github.com/anton-dergunov/lectern)**: Read Jupyter notebooks and markdown on a tablet, a phone or an e-ink reader, and publish them as a website.
 - **[lightroom-bracket-stacker](https://github.com/anton-dergunov/lightroom-bracket-stacker)**: Plugin for Adobe Lightroom Classic that finds exposure-bracketed sequences and imports each one as a stack, ready for HDR merge.
-- **[The Vim Wilds](https://vim-wilds.pages.dev/)**: A mobile-first, offline-capable course for learning Vim through short exercises, with every taught command checked against native Vim.
+- **[The Vim Wilds](https://vim-wilds.pages.dev/)**: A Vim course in bite-sized lessons for your phone or your desk, from the first Esc to macros and :global, in a real Vim editor. _(private for now)_
 - **[harmonic](https://github.com/anton-dergunov/harmonic)**: A minimal distraction-free Spotify playback controller for macOS. Control your music from the menu bar — skip tracks, toggle likes, and view track info at a glance.
 - **[calorie-logger](https://github.com/anton-dergunov/calorie-logger)**: A small, private calorie and macro logger you host yourself: few taps to log, and the day shown as a table.
 - **[workspace-backup](https://github.com/anton-dergunov/workspace-backup)**: Lightweight source-oriented backup system for research, ML, and software engineering workspaces built on top of restic, resticprofile, rclone and apprise.
